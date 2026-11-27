@@ -89,7 +89,6 @@ mindmatch/
 
 This project is created as part of Kalvium's curriculum and is provided as-is for learning purposes.
 
----
-
-
+--
+https://docs.google.com/document/d/1L105McrZ2GbRF8DdkJrlje7qhuyAQLFNJC2mxu6nkXA/edit?usp=sharing
 
